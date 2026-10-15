@@ -1,0 +1,24 @@
+{
+  "originHash" : "e43446ef1272e2fea3e22691ea271be851a9a1ebf626651fc4d348492c098f21",
+  "pins" : [
+    {
+      "identity" : "swift-recipe-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/arraypress/swift-recipe-kit.git",
+      "state" : {
+        "revision" : "871f85644c11c811e3befb49762f93c03b94f6fa",
+        "version" : "0.3.0"
+      }
+    },
+    {
+      "identity" : "swift-text-pdf",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/arraypress/swift-text-pdf.git",
+      "state" : {
+        "revision" : "069a730ec8556a470480ac2d9879b4e0dc20d4b1",
+        "version" : "0.4.2"
+      }
+    }
+  ],
+  "version" : 3
+}
